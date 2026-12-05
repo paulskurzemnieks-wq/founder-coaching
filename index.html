@@ -3,976 +3,354 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pauls Kurzemnieks · 1:1 Founder Coaching</title>
-<meta name="description" content="Three months of private coaching for founders at $20K to $50K a month. Build content that speaks to the customer you actually want.">
-<meta property="og:title" content="Pauls Kurzemnieks · 1:1 Founder Coaching">
-<meta property="og:description" content="Three months of private coaching for founders at $20K to $50K a month. Build content that speaks to the customer you actually want.">
+<title>Pauls Kurzemnieks · Filmmaker for Founders</title>
+<meta name="description" content="8 premium reels a month for founders earning $20K+ a month. I plan, direct and edit. You run the business.">
+<meta property="og:title" content="Pauls Kurzemnieks · Filmmaker for Founders">
+<meta property="og:description" content="8 premium reels a month for founders earning $20K+ a month. I plan, direct and edit. You run the business.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0A0A0A">
+<meta name="theme-color" content="#0A0908">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90' font-family='serif' fill='%23FFC75E'%3EP%3C/text%3E%3C/svg%3E">
 <script src="https://fast.wistia.com/player.js" async></script>
 <script src="https://fast.wistia.com/embed/im21h11tv4.js" async type="module"></script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90' font-family='serif' fill='%23FFC75E'%3EP%3C/text%3E%3C/svg%3E">
 <style>
-:root {
-  --bg:         #0A0908;
-  --bg-alt:     #121110;
-  --card:       #17140E;
-  --card-lift:  #1E1A12;
-  --ink:        #F0E8D3;
-  --ink-soft:   #B9B0A0;
-  --muted:      #7A7268;
-  --hairline:   #2A2620;
-  --hairline-2: #3A342A;
-  --accent:     #FFC75E;
-  --accent-2:   #E5A93E;
-  --accent-dim: #7A5A20;
-  --shadow:     0 1px 0 rgba(255,199,94,.03), 0 32px 80px -30px rgba(0,0,0,.85);
-  --glow:       0 0 0 1px rgba(255,199,94,.18), 0 30px 80px -20px rgba(255,199,94,.12);
+:root{
+  --bg:#0A0908; --bg-alt:#121110; --card:#17140E; --card-lift:#1E1A12;
+  --ink:#F0E8D3; --ink-soft:#B9B0A0; --muted:#7A7268;
+  --line:#2A2620; --line-2:#3A342A;
+  --accent:#FFC75E; --accent-2:#E5A93E;
 }
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; background: var(--bg); }
-body {
-  background: var(--bg);
-  color: var(--ink);
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
-  font-size: 17px;
-  line-height: 1.65;
-  font-feature-settings: 'ss01', 'cv11';
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-}
-img, video, iframe { max-width: 100%; display: block; }
-a { color: inherit; }
-::selection { background: var(--accent); color: var(--bg); }
-
-.wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
-.narrow { max-width: 780px; margin: 0 auto; padding: 0 32px; }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+::selection{background:var(--accent);color:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+.narrow{max-width:760px;margin:0 auto;padding:0 28px}
+section{padding:96px 0;border-top:1px solid var(--line)}
+.serif{font-family:'Fraunces',serif}
+h2{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-.02em;margin:18px 0 20px}
+h2 em,h1 em{font-style:italic;font-weight:300;color:var(--accent)}
+.lead{color:var(--ink-soft);font-size:19px;max-width:620px}
+.eyebrow{font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:24px;height:1px;background:var(--accent)}
 
 /* nav */
-.nav {
-  position: sticky; top: 0; z-index: 50;
-  background: rgba(10,9,8,.78);
-  backdrop-filter: saturate(180%) blur(14px);
-  -webkit-backdrop-filter: saturate(180%) blur(14px);
-  border-bottom: 1px solid var(--hairline);
-}
-.nav-inner {
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 18px 32px; max-width: 1120px; margin: 0 auto;
-}
-.wordmark {
-  font-family: 'Fraunces', serif;
-  font-weight: 500;
-  font-size: 20px;
-  letter-spacing: -0.01em;
-  color: var(--ink);
-}
-.wordmark span { color: var(--accent); }
-.nav-cta {
-  font-size: 13px;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  padding: 9px 18px;
-  border: 1px solid var(--accent);
-  border-radius: 999px;
-  text-decoration: none;
-  color: var(--accent);
-  transition: background .18s ease, color .18s ease;
-}
-.nav-cta:hover { background: var(--accent); color: var(--bg); }
+.nav{position:sticky;top:0;z-index:50;background:rgba(10,9,8,.8);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 28px;max-width:1080px;margin:0 auto}
+.wordmark{font-family:'Fraunces',serif;font-weight:500;font-size:19px;text-decoration:none}
+.wordmark span{color:var(--accent)}
+.nav-cta{font-size:13px;font-weight:500;padding:9px 18px;border:1px solid var(--accent);border-radius:999px;text-decoration:none;color:var(--accent);transition:.18s}
+.nav-cta:hover{background:var(--accent);color:var(--bg)}
 
-/* eyebrow */
-.eyebrow {
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-  color: var(--accent);
-  display: inline-flex; align-items: center; gap: 10px;
-}
-.eyebrow::before {
-  content: ""; display: block; width: 24px; height: 1px; background: var(--accent);
-}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;border-radius:999px;font-weight:500;font-size:15px;text-decoration:none;transition:.18s}
+.btn-primary{background:var(--accent);color:var(--bg)}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-ghost{border:1px solid var(--line-2);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink-soft)}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
 
 /* hero */
-.hero {
-  padding: 96px 0 60px;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-.hero::before {
-  content: "";
-  position: absolute;
-  top: -300px; left: 50%;
-  transform: translateX(-50%);
-  width: 900px; height: 900px;
-  background: radial-gradient(circle at center, rgba(255,199,94,.08) 0%, transparent 60%);
-  pointer-events: none;
-  z-index: 0;
-}
-.hero > * { position: relative; z-index: 1; }
-.hero h1 {
-  font-family: 'Fraunces', serif;
-  font-weight: 400;
-  font-size: clamp(44px, 7vw, 88px);
-  line-height: 1.02;
-  letter-spacing: -0.025em;
-  margin: 28px auto 24px;
-  max-width: 15ch;
-  color: var(--ink);
-}
-.hero h1 em {
-  font-style: italic;
-  font-weight: 300;
-  color: var(--accent);
-}
-.hero .sub {
-  max-width: 620px;
-  margin: 0 auto 40px;
-  color: var(--ink-soft);
-  font-size: 19px;
-  line-height: 1.55;
-}
+.hero{padding:104px 0 72px;text-align:center;position:relative;overflow:hidden;border-top:0}
+.hero::before{content:"";position:absolute;top:-320px;left:50%;transform:translateX(-50%);width:900px;height:900px;background:radial-gradient(circle,rgba(255,199,94,.08) 0%,transparent 60%);pointer-events:none}
+.hero>*{position:relative}
+.hero h1{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(42px,7vw,84px);line-height:1.03;letter-spacing:-.025em;margin:26px auto 24px;max-width:14ch}
+.hero .lead{margin:0 auto;text-align:center}
+.hero .cta-row{justify-content:center}
+.brands{margin-top:64px}
+.brands p{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+.brand-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 34px;font-family:'Fraunces',serif;font-size:21px;color:var(--ink-soft)}
+.brand-row span.more{font-family:'Inter',sans-serif;font-size:14px;color:var(--accent);align-self:center}
 
-/* video frame */
-.video-frame {
-  position: relative;
-  max-width: 940px;
-  margin: 24px auto 0;
-  padding: 14px;
-  background: var(--card);
-  border: 1px solid var(--hairline-2);
-  border-radius: 10px;
-  box-shadow: var(--shadow);
-}
-.video-frame::before, .video-frame::after {
-  content: ""; position: absolute;
-  width: 12px; height: 12px;
-  border: 1px solid var(--accent);
-  opacity: .55;
-}
-.video-frame::before { top: -6px; left: -6px; border-right: 0; border-bottom: 0; }
-.video-frame::after { bottom: -6px; right: -6px; border-left: 0; border-top: 0; }
-.video-embed {
-  position: relative;
-  padding-bottom: 56.25%;
-  height: 0;
-  overflow: hidden;
-  border-radius: 4px;
-  background: #000;
-}
-.video-embed iframe,
-.video-embed video,
-.video-embed wistia-player {
-  position: absolute;
-  top: 0; left: 0; width: 100%; height: 100%;
-  border: 0;
-  background: #000;
-}
-.video-embed video { object-fit: cover; }
-.video-embed wistia-player { display: block; }
-wistia-player[media-id='im21h11tv4']:not(:defined) {
-  position: absolute;
-  top: 0; left: 0; width: 100%; height: 100%;
-  background: center / cover no-repeat url('https://fast.wistia.com/embed/medias/im21h11tv4/swatch');
-  display: block;
-  filter: blur(5px);
-}
-.video-caption {
-  margin-top: 18px;
-  font-size: 12px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--muted);
-  text-align: center;
-}
+/* video */
+.video-frame{max-width:880px;margin:48px auto 0;padding:8px;border:1px solid var(--line-2);border-radius:14px;background:var(--card);box-shadow:0 30px 80px -20px rgba(255,199,94,.12)}
+.video-embed{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:8px;background:#000}
+.video-embed wistia-player{position:absolute;top:0;left:0;width:100%;height:100%;border:0;background:#000;display:block}
+wistia-player[media-id='im21h11tv4']:not(:defined){position:absolute;top:0;left:0;width:100%;height:100%;background:center / cover no-repeat url('https://fast.wistia.com/embed/medias/im21h11tv4/swatch');display:block;filter:blur(5px)}
+.video-caption{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);padding:12px 0 6px}
 
-/* CTAs */
-.cta-row { margin-top: 40px; display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
-.btn {
-  display: inline-flex; align-items: center; gap: 10px;
-  padding: 16px 32px;
-  font-family: 'Inter', sans-serif;
-  font-weight: 500;
-  font-size: 15px;
-  letter-spacing: 0.01em;
-  text-decoration: none;
-  border-radius: 999px;
-  transition: transform .18s ease, background .18s ease, color .18s ease, box-shadow .18s ease, border-color .18s ease;
-  cursor: pointer;
-  border: 0;
-}
-.btn-primary {
-  background: var(--accent);
-  color: var(--bg);
-  box-shadow: 0 14px 32px -12px rgba(255,199,94,.55), inset 0 -2px 0 rgba(0,0,0,.15);
-}
-.btn-primary:hover { background: #FFD57A; transform: translateY(-1px); }
-.btn-primary::after {
-  content: "→";
-  transition: transform .18s ease;
-}
-.btn-primary:hover::after { transform: translateX(4px); }
-.btn-ghost {
-  background: transparent;
-  color: var(--ink);
-  border: 1px solid var(--hairline-2);
-}
-.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+/* problem */
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.point{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px}
+.point h3{font-family:'Fraunces',serif;font-weight:400;font-size:23px;line-height:1.2;margin-bottom:10px}
+.point p{color:var(--ink-soft);font-size:16px}
 
-/* stat row */
-.stat-row {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-  padding: 56px 0;
-  border-top: 1px solid var(--hairline);
-  border-bottom: 1px solid var(--hairline);
-  margin-top: 88px;
-  text-align: center;
-}
-.stat .num {
-  font-family: 'Fraunces', serif;
-  font-weight: 400;
-  font-size: clamp(36px, 5vw, 56px);
-  line-height: 1;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-}
-.stat .num em { font-style: italic; font-weight: 300; color: var(--accent); }
-.stat .lbl {
-  margin-top: 12px;
-  font-size: 12px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-@media (max-width: 640px) {
-  .stat-row { grid-template-columns: 1fr; gap: 40px; }
-}
+/* offer */
+.offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
+.item{display:flex;gap:18px;padding:26px;border:1px solid var(--line);border-radius:12px;background:var(--bg-alt)}
+.item .num{font-family:'Fraunces',serif;font-style:italic;color:var(--accent);font-size:28px;line-height:1;min-width:28px}
+.item h3{font-size:17px;font-weight:600;margin-bottom:6px}
+.item p{color:var(--ink-soft);font-size:16px}
 
-/* section base */
-section { padding: 120px 0; position: relative; }
-.section-head { text-align: center; margin-bottom: 64px; }
-.section-head h2 {
-  font-family: 'Fraunces', serif;
-  font-weight: 400;
-  font-size: clamp(34px, 5vw, 58px);
-  line-height: 1.08;
-  letter-spacing: -0.02em;
-  margin-top: 24px;
-  max-width: 20ch;
-  margin-left: auto; margin-right: auto;
-  color: var(--ink);
-}
-.section-head h2 em { font-style: italic; font-weight: 300; color: var(--accent); }
-.section-head .lede {
-  margin-top: 22px;
-  max-width: 620px;
-  margin-left: auto; margin-right: auto;
-  color: var(--ink-soft);
-  font-size: 18px;
-  line-height: 1.6;
-}
+/* steps */
+.steps{list-style:none;margin-top:40px;border-left:1px solid var(--line-2);padding-left:28px}
+.steps li{position:relative;padding:0 0 30px}
+.steps li::before{content:"";position:absolute;left:-34px;top:9px;width:11px;height:11px;border-radius:50%;background:var(--accent)}
+.steps h3{font-size:17px;font-weight:600}
+.steps p{color:var(--ink-soft);font-size:16px}
 
-/* problem section */
-.problem { background: var(--bg-alt); }
-.problem-copy p {
-  font-family: 'Fraunces', serif;
-  font-weight: 300;
-  font-size: clamp(20px, 2.4vw, 26px);
-  line-height: 1.5;
-  color: var(--ink);
-  margin-bottom: 18px;
-  letter-spacing: -0.01em;
-}
-.problem-copy p.aphorism {
-  font-style: italic;
-  color: var(--accent);
-  border-left: 1px solid var(--accent);
-  padding-left: 20px;
-  margin: 32px 0;
-}
-.problem-copy p:last-child { margin-bottom: 0; }
+/* pricing */
+.price-wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:44px;align-items:stretch}
+.price{background:var(--card);border:1px solid var(--accent);border-radius:14px;padding:38px;box-shadow:0 0 0 1px rgba(255,199,94,.12),0 30px 80px -20px rgba(255,199,94,.1)}
+.price .tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+.price .amount{font-family:'Fraunces',serif;font-size:64px;line-height:1;margin:16px 0 4px;letter-spacing:-.02em}
+.price .amount small{font-size:20px;color:var(--ink-soft);font-family:'Inter',sans-serif}
+.price ul{list-style:none;margin:26px 0 30px}
+.price li{padding:10px 0;border-top:1px solid var(--line);font-size:16px;display:flex;gap:12px}
+.price li::before{content:"✓";color:var(--accent)}
+.addon{background:var(--bg-alt);border:1px solid var(--line);border-radius:14px;padding:38px;display:flex;flex-direction:column}
+.addon .tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.addon h3{font-family:'Fraunces',serif;font-weight:400;font-size:30px;line-height:1.1;margin:16px 0 12px}
+.addon p{color:var(--ink-soft);font-size:16px}
+.addon .small{margin-top:auto;padding-top:24px;font-size:14px;color:var(--muted)}
 
-/* frame grid */
-.frame-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 0;
-  border-top: 1px solid var(--hairline-2);
-  border-bottom: 1px solid var(--hairline-2);
-}
-.frame-cell {
-  padding: 44px 28px;
-  border-right: 1px solid var(--hairline);
-  background: var(--card);
-  transition: background .3s ease;
-}
-.frame-cell:hover { background: var(--card-lift); }
-.frame-cell:last-child { border-right: 0; }
-.frame-letter {
-  font-family: 'Fraunces', serif;
-  font-weight: 300;
-  font-style: italic;
-  font-size: 68px;
-  line-height: 1;
-  color: var(--accent);
-  margin-bottom: 20px;
-}
-.frame-name {
-  font-family: 'Fraunces', serif;
-  font-weight: 500;
-  font-size: 22px;
-  letter-spacing: -0.01em;
-  margin-bottom: 12px;
-  color: var(--ink);
-}
-.frame-desc {
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--ink-soft);
-}
-@media (max-width: 900px) {
-  .frame-grid { grid-template-columns: repeat(2, 1fr); }
-  .frame-cell { border-right: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
-  .frame-cell:nth-child(2n) { border-right: 0; }
-  .frame-cell:last-child { border-bottom: 0; }
-}
-@media (max-width: 540px) {
-  .frame-grid { grid-template-columns: 1fr; }
-  .frame-cell { border-right: 0; border-bottom: 1px solid var(--hairline); }
-  .frame-cell:last-child { border-bottom: 0; }
-}
-
-/* what you get */
-.deliverables {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-.deliverable {
-  padding: 32px 28px;
-  background: var(--card);
-  border: 1px solid var(--hairline);
-  border-radius: 6px;
-  transition: border-color .18s ease, transform .18s ease;
-}
-.deliverable:hover { border-color: var(--accent-dim); transform: translateY(-2px); }
-.deliverable .d-num {
-  font-family: 'Fraunces', serif;
-  font-style: italic;
-  font-size: 14px;
-  color: var(--accent);
-  margin-bottom: 8px;
-  letter-spacing: 0.04em;
-}
-.deliverable h3 {
-  font-family: 'Fraunces', serif;
-  font-weight: 500;
-  font-size: 22px;
-  letter-spacing: -0.01em;
-  margin-bottom: 10px;
-  color: var(--ink);
-}
-.deliverable p {
-  font-size: 15px;
-  line-height: 1.6;
-  color: var(--ink-soft);
-}
-@media (max-width: 700px) {
-  .deliverables { grid-template-columns: 1fr; }
-}
-
-/* investment card */
-.invest {
-  background: var(--card);
-  color: var(--ink);
-  padding: 72px 48px;
-  border-radius: 10px;
-  text-align: center;
-  max-width: 720px;
-  margin: 0 auto;
-  border: 1px solid var(--hairline-2);
-  box-shadow: var(--glow);
-  position: relative;
-  overflow: hidden;
-}
-.invest::before {
-  content: "";
-  position: absolute;
-  top: -200px; left: -200px;
-  width: 400px; height: 400px;
-  background: radial-gradient(circle, rgba(255,199,94,.12) 0%, transparent 60%);
-  pointer-events: none;
-}
-.invest::after {
-  content: "";
-  position: absolute;
-  bottom: -200px; right: -200px;
-  width: 400px; height: 400px;
-  background: radial-gradient(circle, rgba(255,199,94,.08) 0%, transparent 60%);
-  pointer-events: none;
-}
-.invest > * { position: relative; z-index: 1; }
-.invest .eyebrow { color: var(--accent); }
-.invest .eyebrow::before { background: var(--accent); }
-.invest h3 {
-  font-family: 'Fraunces', serif;
-  font-weight: 400;
-  font-size: clamp(30px, 4.2vw, 44px);
-  line-height: 1.1;
-  letter-spacing: -0.02em;
-  margin: 20px 0 28px;
-}
-.invest h3 em { font-style: italic; color: var(--accent); font-weight: 300; }
-.invest .price {
-  font-family: 'Fraunces', serif;
-  font-weight: 400;
-  font-size: clamp(56px, 8vw, 96px);
-  line-height: 1;
-  letter-spacing: -0.03em;
-  margin: 12px 0 6px;
-  color: var(--ink);
-}
-.invest .price sup {
-  font-size: 0.4em;
-  vertical-align: super;
-  color: var(--accent);
-  margin-right: 4px;
-  font-weight: 500;
-}
-.invest .period {
-  font-size: 13px;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-bottom: 32px;
-}
-.invest ul {
-  list-style: none;
-  text-align: left;
-  max-width: 480px;
-  margin: 0 auto 40px;
-}
-.invest ul li {
-  padding: 12px 0 12px 28px;
-  position: relative;
-  border-bottom: 1px solid var(--hairline);
-  font-size: 15px;
-  color: var(--ink-soft);
-}
-.invest ul li:last-child { border-bottom: 0; }
-.invest ul li::before {
-  content: "";
-  position: absolute; left: 0; top: 20px;
-  width: 14px; height: 1px; background: var(--accent);
-}
-.invest .btn-primary {
-  background: var(--accent);
-  color: var(--bg);
-}
-.invest .btn-primary:hover { background: #FFD57A; }
-.invest .addon {
-  margin-top: 28px;
-  font-size: 13px;
-  color: var(--muted);
-  letter-spacing: 0.01em;
-}
-.invest .addon strong { color: var(--accent); font-weight: 500; }
-
-/* who this is for */
-.fit-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 24px;
-}
-.fit-col {
-  padding: 40px 32px;
-  border: 1px solid var(--hairline);
-  border-radius: 6px;
-  background: var(--card);
-}
-.fit-col.no { background: transparent; }
-.fit-col h4 {
-  font-family: 'Fraunces', serif;
-  font-weight: 500;
-  font-size: 22px;
-  margin-bottom: 24px;
-  letter-spacing: -0.01em;
-  display: flex; align-items: center; gap: 12px;
-  color: var(--ink);
-}
-.fit-col h4::before {
-  display: inline-block;
-  width: 28px; height: 28px;
-  border-radius: 50%;
-  text-align: center;
-  line-height: 28px;
-  font-family: 'Inter', sans-serif;
-  font-size: 14px;
-  font-weight: 500;
-}
-.fit-col.yes h4::before { content: "✓"; background: var(--accent); color: var(--bg); }
-.fit-col.no h4::before { content: "✕"; background: transparent; color: var(--muted); border: 1px solid var(--hairline-2); }
-.fit-col ul { list-style: none; }
-.fit-col li {
-  padding: 12px 0;
-  border-bottom: 1px solid var(--hairline);
-  font-size: 15px;
-  color: var(--ink-soft);
-  line-height: 1.5;
-}
-.fit-col li:last-child { border-bottom: 0; }
-@media (max-width: 700px) {
-  .fit-grid { grid-template-columns: 1fr; }
-}
+/* fit */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.fit div{padding:30px;border-radius:12px;border:1px solid var(--line)}
+.fit h3{font-size:13px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px}
+.fit .yes h3{color:var(--accent)}
+.fit .no h3{color:var(--muted)}
+.fit ul{list-style:none}
+.fit li{padding:8px 0;color:var(--ink-soft);font-size:16px;border-top:1px solid var(--line)}
 
 /* about */
-.about { background: var(--bg-alt); }
-.about-inner {
-  display: grid;
-  grid-template-columns: 1fr 1.5fr;
-  gap: 64px;
-  align-items: center;
-}
-.about-photo {
-  aspect-ratio: 4 / 5;
-  background: var(--card);
-  border-radius: 6px;
-  position: relative;
-  overflow: hidden;
-  border: 1px solid var(--hairline-2);
-  box-shadow: var(--shadow);
-}
-.about-photo img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  object-position: center center;
-  display: block;
-}
-.about-photo::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at 30% 20%, rgba(255,199,94,.10) 0%, transparent 55%);
-  pointer-events: none;
-}
-.about h2 {
-  font-family: 'Fraunces', serif;
-  font-weight: 400;
-  font-size: clamp(30px, 4.2vw, 46px);
-  line-height: 1.1;
-  letter-spacing: -0.02em;
-  margin: 20px 0 24px;
-  color: var(--ink);
-}
-.about h2 em { font-style: italic; font-weight: 300; color: var(--accent); }
-.about p {
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--ink-soft);
-  margin-bottom: 16px;
-}
-@media (max-width: 800px) {
-  .about-inner { grid-template-columns: 1fr; gap: 40px; }
-  .about-photo { max-width: 280px; margin: 0 auto; }
-}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.about img{border-radius:12px;border:1px solid var(--line-2);width:100%;aspect-ratio:4/5;object-fit:cover}
+.about p{color:var(--ink-soft);margin-bottom:16px}
+.about p strong{color:var(--ink);font-weight:500}
 
 /* faq */
-.faq-list details {
-  border-bottom: 1px solid var(--hairline);
-  padding: 26px 0;
-  transition: border-color .18s ease;
-}
-.faq-list details[open] { border-bottom-color: var(--accent-dim); }
-.faq-list details[open] summary::after { transform: rotate(45deg); color: var(--accent); }
-.faq-list summary {
-  cursor: pointer;
-  font-family: 'Fraunces', serif;
-  font-weight: 500;
-  font-size: 20px;
-  letter-spacing: -0.01em;
-  list-style: none;
-  display: flex; justify-content: space-between; align-items: flex-start;
-  gap: 24px;
-  color: var(--ink);
-  transition: color .18s ease;
-}
-.faq-list summary:hover { color: var(--accent); }
-.faq-list summary::-webkit-details-marker { display: none; }
-.faq-list summary::after {
-  content: "+";
-  font-family: 'Inter', sans-serif;
-  font-weight: 300;
-  font-size: 28px;
-  line-height: 1;
-  color: var(--accent);
-  transition: transform .2s ease, color .18s ease;
-  flex-shrink: 0;
-}
-.faq-list .a {
-  margin-top: 14px;
-  color: var(--ink-soft);
-  font-size: 16px;
-  line-height: 1.7;
-  max-width: 62ch;
-}
+details{border-top:1px solid var(--line);padding:22px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-size:18px;font-weight:500;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--ink-soft);margin-top:12px;font-size:16px}
 
-/* final cta */
-.final-cta {
-  text-align: center;
-  padding: 140px 0;
-  background: var(--bg);
-  position: relative;
-  overflow: hidden;
-}
-.final-cta::before {
-  content: "";
-  position: absolute;
-  top: 50%; left: 50%;
-  transform: translate(-50%, -50%);
-  width: 900px; height: 500px;
-  background: radial-gradient(ellipse at center, rgba(255,199,94,.08) 0%, transparent 60%);
-  pointer-events: none;
-}
-.final-cta > * { position: relative; z-index: 1; }
-.final-cta .rule {
-  display: block;
-  width: 40px; height: 1px;
-  background: var(--accent);
-  margin: 0 auto 40px;
-}
-.final-cta .rule-end { margin: 40px auto 0; }
-.final-cta h2 {
-  font-family: 'Fraunces', serif;
-  font-weight: 300;
-  font-style: italic;
-  font-size: clamp(32px, 5vw, 58px);
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  max-width: 20ch;
-  margin: 0 auto 32px;
-  color: var(--ink);
-}
-.final-cta p {
-  max-width: 520px;
-  margin: 0 auto 40px;
-  color: var(--ink-soft);
-  font-size: 17px;
-}
+/* final */
+.final{text-align:center}
+.final h2{max-width:16ch;margin-left:auto;margin-right:auto}
+.final .lead{margin:0 auto}
+.final .cta-row{justify-content:center}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ink)}
+footer nav{display:flex;gap:22px}
 
-/* footer */
-footer {
-  border-top: 1px solid var(--hairline);
-  padding: 44px 32px;
-  text-align: center;
-  font-size: 13px;
-  color: var(--muted);
-  letter-spacing: 0.01em;
-  background: var(--bg);
-}
-footer .wordmark { font-size: 16px; margin-bottom: 10px; display: block; color: var(--ink); }
-footer a { color: var(--ink-soft); text-decoration: none; margin: 0 10px; transition: color .18s ease; }
-footer a:hover { color: var(--accent); }
-
-/* motion */
-@media (prefers-reduced-motion: no-preference) {
-  .reveal { opacity: 0; transform: translateY(12px); transition: opacity .8s ease, transform .8s ease; }
-  .reveal.in { opacity: 1; transform: none; }
+@media (max-width:820px){
+  section{padding:72px 0}
+  .points,.offer-grid,.price-wrap,.fit,.about{grid-template-columns:1fr}
+  .about{gap:32px}
+  .hero{padding:72px 0 56px}
+  .price,.addon{padding:30px}
+  .video-frame{margin-top:36px;padding:5px}
 }
 </style>
 </head>
 <body>
 
-<nav class="nav">
+<header class="nav">
   <div class="nav-inner">
-    <div class="wordmark">Pauls <span>Kurzemnieks</span></div>
-    <a href="#apply" class="nav-cta">Apply</a>
-  </div>
-</nav>
-
-<header class="hero wrap">
-  <span class="eyebrow">Private 1:1 Coaching · 3 Months</span>
-  <h1>Build content that attracts <em>the right customer</em>, not the biggest crowd.</h1>
-  <p class="sub">For founders at $20K to $50K a month whose content is polished, consistent, and still not converting into the clients they actually want.</p>
-
-  <div class="video-frame reveal">
-    <div class="video-embed">
-      <wistia-player media-id="im21h11tv4" aspect="1.7777777777777777"></wistia-player>
-    </div>
-    <div class="video-caption">Watch first · 7 minutes</div>
-  </div>
-
-  <div class="cta-row">
-    <a href="#apply" class="btn btn-primary">Apply to work with me</a>
-    <a href="#frame" class="btn btn-ghost">See the method</a>
+    <a class="wordmark" href="#">Pauls<span>.</span></a>
+    <a class="nav-cta" href="#apply">Apply</a>
   </div>
 </header>
 
-<div class="wrap">
-  <div class="stat-row">
-    <div class="stat">
-      <div class="num"><em>300K</em>/mo</div>
-      <div class="lbl">Own content reach</div>
-    </div>
-    <div class="stat">
-      <div class="num">400K<em>+</em></div>
-      <div class="lbl">Client video views</div>
-    </div>
-    <div class="stat">
-      <div class="num"><em>12</em> calls</div>
-      <div class="lbl">Over 3 months, 1:1</div>
-    </div>
-  </div>
-</div>
+<main>
 
-<section class="problem">
-  <div class="narrow">
-    <div class="section-head">
-      <span class="eyebrow">The Real Problem</span>
-      <h2>You're not posting <em>too little</em>. You're posting for <em>the wrong person</em>.</h2>
-    </div>
-    <div class="problem-copy">
-      <p>You've built a real business. Something that works. Something that pays.</p>
-      <p>But your content isn't at the level your business is.</p>
-      <p>Maybe an agency ships you clean posts built for a massive audience. So you get views from people who will never buy from you.</p>
-      <p>Or you're doing it by the book. Posting daily. Giving value. Sharing tips. And nothing really happens. People watch. Maybe follow. Then disappear.</p>
-      <p class="aphorism">Reach isn't the goal. Reach is a byproduct. The goal is the right person watching, trusting, and eventually working with you.</p>
-      <p>You haven't been doing anything wrong. You've just been taught to optimise for the wrong thing.</p>
-    </div>
-  </div>
-</section>
-
-<section id="frame">
+<!-- HERO -->
+<section class="hero">
   <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">The Method</span>
-      <h2>The <em>FRAME</em> Method</h2>
-      <p class="lede">Five pillars that turn generic value-posting into content only you could have made. And only your ideal customer would care about.</p>
+    <span class="eyebrow">Filmmaker for founders</span>
+    <h1>Your business is premium. Your content <em>isn’t.</em></h1>
+    <p class="lead">I plan, direct and edit 8 premium reels a month for founders earning $20K+ a month. Your content finally matches the level of your business, and you stay focused on running it.</p>
+
+    <div class="video-frame">
+      <div class="video-embed">
+        <wistia-player media-id="im21h11tv4" aspect="1.7777777777777777"></wistia-player>
+      </div>
+      <div class="video-caption">Watch first · 7 minutes</div>
     </div>
-    <div class="frame-grid">
-      <div class="frame-cell">
-        <div class="frame-letter">F</div>
-        <div class="frame-name">Focus</div>
-        <div class="frame-desc">Know your ideal customer deeper than age and industry. Their day, their decisions, their fears, their ambitions. The stuff most brands never bother with.</div>
-      </div>
-      <div class="frame-cell">
-        <div class="frame-letter">R</div>
-        <div class="frame-name">Repetition</div>
-        <div class="frame-desc">Reinforce the same positioning until the market can't picture the category without you in it.</div>
-      </div>
-      <div class="frame-cell">
-        <div class="frame-letter">A</div>
-        <div class="frame-name">Authority</div>
-        <div class="frame-desc">Your external and internal Outliers. Background, results, beliefs, how you actually think. The things no one can copy off you.</div>
-      </div>
-      <div class="frame-cell">
-        <div class="frame-letter">M</div>
-        <div class="frame-name">Mechanism</div>
-        <div class="frame-desc">Don't tell them what to do. Show them why it works. Belief shift beats another value post every time.</div>
-      </div>
-      <div class="frame-cell">
-        <div class="frame-letter">E</div>
-        <div class="frame-name">Emotion</div>
-        <div class="frame-desc">Information doesn't move people. Feeling does. Every post should make the right person feel, rethink, or reframe.</div>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#apply">Apply to work with me →</a>
+      <a class="btn btn-ghost" href="#how">See how it works</a>
+    </div>
+    <div class="brands">
+      <p>Brands I’ve made content for</p>
+      <div class="brand-row">
+        <span>ElevenLabs</span><span>Captions</span><span>V Spa</span><span>Brightnstar</span><span>Brite</span><span>Flokati</span><span class="more">+ 50 more</span>
       </div>
     </div>
   </div>
 </section>
 
-<section style="background: var(--bg-alt);">
+<!-- PROBLEM -->
+<section>
   <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">What You Get</span>
-      <h2>Three months. <em>Twelve calls.</em> Zero templates.</h2>
-      <p class="lede">Not a course. Not a Slack group. Private, hands-on work on your business, your customer, your positioning, until the content lands.</p>
-    </div>
-    <div class="deliverables">
-      <div class="deliverable">
-        <div class="d-num">01</div>
-        <h3>12 × 1:1 calls</h3>
-        <p>One hour, four times a month, for three months. Real work, real feedback. Not another group Q&amp;A where you get talked over.</p>
+    <span class="eyebrow">The problem</span>
+    <h2>You built something real. Your content <em>says otherwise.</em></h2>
+    <p class="lead">The right customer looks you up before they ever talk to you. If what they find looks cheaper than what you actually do, you lose them before the first call.</p>
+    <div class="points">
+      <div class="point">
+        <h3>People judge you before you speak</h3>
+        <p>A great business with average content looks like an average business.</p>
       </div>
-      <div class="deliverable">
-        <div class="d-num">02</div>
-        <h3>Async WhatsApp support</h3>
-        <p>Voice notes, drafts, hook reviews, on-the-spot decisions between calls. You get me. Not a form to fill in and wait on.</p>
+      <div class="point">
+        <h3>Agency content looks like everyone else</h3>
+        <p>Stock templates and trends make you blend in with the people you’re better than.</p>
       </div>
-      <div class="deliverable">
-        <div class="d-num">03</div>
-        <h3>Weekly accountability</h3>
-        <p>A structured weekly check-in so momentum compounds instead of stalling in month two.</p>
-      </div>
-      <div class="deliverable">
-        <div class="d-num">04</div>
-        <h3>Content strategy &amp; positioning</h3>
-        <p>What you talk about, what you get known for, what you deliberately don't touch. Built from your business, not from a swipe file.</p>
-      </div>
-      <div class="deliverable">
-        <div class="d-num">05</div>
-        <h3>Scripts, hooks, video feedback</h3>
-        <p>Turn ideas into content that actually communicates. Every draft reviewed until it's shipping, not sitting in Notes.</p>
-      </div>
-      <div class="deliverable">
-        <div class="d-num">06</div>
-        <h3>Your own ICP Blueprint</h3>
-        <p>A private strategic document you keep long after the three months. Who, what, why, and how. All codified.</p>
+      <div class="point">
+        <h3>You don’t have time to figure it out</h3>
+        <p>The bigger the business gets, the less time you have for filming, editing and posting.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="apply">
+<!-- OFFER -->
+<section id="how">
   <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Investment</span>
-      <h2>One offer. One price. <em>No tiers.</em></h2>
-    </div>
-    <div class="invest">
-      <span class="eyebrow">1:1 Founder Coaching</span>
-      <h3>Twelve private calls over <em>three months</em></h3>
-      <div class="price"><sup>$</sup>6,000</div>
-      <div class="period">Total · 3 months · 12 calls</div>
-      <ul>
-        <li>12 × 1:1 strategy calls (one hour each)</li>
-        <li>Async WhatsApp support between sessions</li>
-        <li>Weekly accountability check-ins</li>
-        <li>Content strategy, positioning, and scripts</li>
-        <li>Ongoing video and hook feedback</li>
-        <li>Your ICP Blueprint, yours to keep</li>
-      </ul>
-      <a href="https://form.typeform.com/to/oT1EvoCr" class="btn btn-primary" target="_blank" rel="noopener">Apply to work with me</a>
-      <div class="addon"><strong>Optional.</strong> Add editing done by my team for another <strong>$1,500</strong>. You show up and record. We handle post.</div>
+    <span class="eyebrow">What you get</span>
+    <h2>8 premium reels. <em>Every month.</em></h2>
+    <p class="lead">You bring the knowledge and the face. I bring the story, the direction and the edit.</p>
+    <div class="offer-grid">
+      <div class="item"><span class="num">1</span><div><h3>Strategy call</h3><p>Each month we decide what to say and who it’s for, so every reel speaks to the customer you actually want.</p></div></div>
+      <div class="item"><span class="num">2</span><div><h3>Scripts in your voice</h3><p>I write the hooks and outlines. You don’t have to come up with ideas or stare at a blank page.</p></div></div>
+      <div class="item"><span class="num">3</span><div><h3>Directed filming</h3><p>I direct you live on a video call while you film: where to stand, how to light it, what to say and how to say it.</p></div></div>
+      <div class="item"><span class="num">4</span><div><h3>8 finished reels</h3><p>Edited, colour graded and captioned, ready to post. Premium enough to match your business.</p></div></div>
     </div>
   </div>
 </section>
 
-<section style="background: var(--bg-alt);">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Fit Check</span>
-      <h2>This is <em>for</em>, and definitely <em>not for</em>.</h2>
-    </div>
-    <div class="fit-grid">
-      <div class="fit-col yes">
-        <h4>For you if</h4>
-        <ul>
-          <li>You're already doing $20K to $50K a month and your business works.</li>
-          <li>Your content feels generic compared to how good the actual work is.</li>
-          <li>You want fewer, better viewers, not another follower count.</li>
-          <li>You want to be personally involved, not to outsource yourself.</li>
-          <li>You'd rather do 12 focused calls than watch 40 hours of course video.</li>
-        </ul>
-      </div>
-      <div class="fit-col no">
-        <h4>Not for you if</h4>
-        <ul>
-          <li>You're pre-revenue or still validating what you sell.</li>
-          <li>You want someone to run your account so you don't have to show up.</li>
-          <li>You want templates, viral hacks, or a "10× your reach" promise.</li>
-          <li>You're looking for the cheapest option, not the right one.</li>
-          <li>You want group coaching or a course library. This isn't that.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="about">
-  <div class="wrap">
-    <div class="about-inner">
-      <figure class="about-photo">
-        <img src="photo/pk.jpg" alt="Pauls Kurzemnieks" loading="lazy" width="714" height="892">
-      </figure>
-      <div>
-        <span class="eyebrow">Who You're Working With</span>
-        <h2>I stopped chasing <em>everyone</em>. That's when it worked.</h2>
-        <p>I'm Pauls. I've spent the last decade making videos. First as a filmmaker for brands and hospitality. Then building my own audience the same way I now help clients build theirs.</p>
-        <p>When I stopped making content for "everyone" and started making it specifically for the person I actually wanted to work with, views sometimes went down. Clients went up. Trust went up. Positioning got sharper. And what I could charge changed entirely.</p>
-        <p>That's the shift I now install in founders one at a time. Not with hacks. With a method. The same one you saw in the video.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
+<!-- HOW IT WORKS -->
 <section>
   <div class="narrow">
-    <div class="section-head">
-      <span class="eyebrow">FAQ</span>
-      <h2>Things founders <em>actually ask</em>.</h2>
-    </div>
-    <div class="faq-list">
-      <details>
-        <summary>Why not just hire an agency?</summary>
-        <div class="a">You can. Agencies are useful. But an agency has many clients. You're one of many accounts. I work with you one on one, learn your business, your customer, your positioning, and give feedback tied to your specific situation. Not another generic post designed for a mass audience.</div>
-      </details>
-      <details>
-        <summary>How much time will this take from me each week?</summary>
-        <div class="a">Plan for one 60-minute call per week plus 2 to 4 hours of implementation (recording, editing decisions, message reviews). Async WhatsApp support handles the smaller stuff so we don't burn call time on it.</div>
-      </details>
-      <details>
-        <summary>Do I need to be on camera?</summary>
-        <div class="a">For personal-brand founders, yes. Content that positions you eventually has you in it. If you're camera-shy, we'll build up to it and shape a format that fits you. I've walked business owners from "I hate this" to running their own shoots in weeks.</div>
-      </details>
-      <details>
-        <summary>What if I already have content that works?</summary>
-        <div class="a">Better. We sharpen what's working, kill what's not, and re-anchor everything to the customer you actually want. Fewer swings. Higher hit rate.</div>
-      </details>
-      <details>
-        <summary>What if I want editing done for me too?</summary>
-        <div class="a">Add the editing package for another $1,500 over the three months. My team handles post-production so you focus on showing up and recording.</div>
-      </details>
-      <details>
-        <summary>Is there a payment plan?</summary>
-        <div class="a">Yes. We can talk about it on the call if you're a fit. Default is paid in full up front for the three-month program.</div>
-      </details>
-      <details>
-        <summary>What happens after I apply?</summary>
-        <div class="a">You fill out a short application. If we're a match, we jump on a call to talk through your business, your goals, and whether this is the right container for you. If not, I'll tell you straight. No pressure sales.</div>
-      </details>
-      <details>
-        <summary>Why only a limited number of clients?</summary>
-        <div class="a">Because this is genuinely one on one. If I take on 50 people, everyone gets a fraction of my attention. I'd rather work with fewer founders and actually be involved.</div>
-      </details>
+    <span class="eyebrow">How it works</span>
+    <h2>Simple from <em>day one.</em></h2>
+    <ol class="steps">
+      <li><h3>Apply</h3><p>A short form so I can see your business and where your content is now.</p></li>
+      <li><h3>Intro call</h3><p>We talk about your goals and whether we’re a fit. No pitch deck.</p></li>
+      <li><h3>Plan and script</h3><p>We pick the month’s topics and I write the scripts.</p></li>
+      <li><h3>Film</h3><p>One focused session with me directing you remotely, or I fly out and film on location.</p></li>
+      <li><h3>Get your reels</h3><p>8 finished reels delivered through the month. Then we do it again, every month, on retainer.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="wrap">
+    <span class="eyebrow">Investment</span>
+    <h2>One monthly retainer. <em>No guesswork.</em></h2>
+    <div class="price-wrap">
+      <div class="price">
+        <span class="tag">Monthly retainer</span>
+        <div class="amount"><small>from </small>$3,000<small> / month</small></div>
+        <p style="color:var(--ink-soft)">An ongoing content partner. 8 premium reels every month, planned, directed and edited.</p>
+        <ul>
+          <li>Monthly strategy call</li>
+          <li>Hooks and scripts written for you</li>
+          <li>Live remote direction while you film</li>
+          <li>8 edited, graded, captioned reels</li>
+        </ul>
+        <a class="btn btn-primary" href="#apply">Apply now →</a>
+      </div>
+      <div class="addon">
+        <span class="tag">Add-on</span>
+        <h3>Fly me out</h3>
+        <p>Want it filmed on location? I come to you for a full shoot day and capture footage we can cut into content for months.</p>
+        <p class="small">Travel covered by you, plus a day rate. Priced per shoot.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="final-cta">
-  <div class="narrow">
-    <span class="rule"></span>
-    <span class="eyebrow">Ready When You Are</span>
-    <h2>Stop posting for the crowd. Start posting for the customer.</h2>
-    <p>If your business already works and your content doesn't reflect it, this is what fixes that. Twelve calls. Three months. One offer.</p>
-    <a href="https://form.typeform.com/to/oT1EvoCr" class="btn btn-primary" target="_blank" rel="noopener">Apply to work with me</a>
-    <span class="rule rule-end"></span>
+<!-- FIT -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Is this for you?</span>
+    <h2>Built for founders <em>who are already winning.</em></h2>
+    <div class="fit">
+      <div class="yes">
+        <h3>A great fit if you</h3>
+        <ul>
+          <li>Run a business doing $20K+ a month</li>
+          <li>Know your content doesn’t match your level</li>
+          <li>Are happy to be on camera with good direction</li>
+          <li>Want the right customers, not just more views</li>
+        </ul>
+      </div>
+      <div class="no">
+        <h3>Not a fit if you</h3>
+        <ul>
+          <li>Haven’t started making money yet</li>
+          <li>Want viral tricks and trends</li>
+          <li>Are looking for the cheapest option</li>
+          <li>Don’t want to show up on camera at all</li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
+
+<!-- ABOUT -->
+<section>
+  <div class="wrap about">
+    <img src="photo/pk.jpg" alt="Pauls Kurzemnieks">
+    <div>
+      <span class="eyebrow">About me</span>
+      <h2>I’m Pauls, a filmmaker <em>from Latvia.</em></h2>
+      <p>I started making YouTube videos in 2021 and fell in love with storytelling: making something that actually makes people feel something.</p>
+      <p>Since then I’ve made ads for <strong>ElevenLabs</strong> and <strong>Captions</strong>, filmed villas in Marbella, and created for <strong>50+ brands</strong>.</p>
+      <p>About <strong>90% of my clients find me through my own content.</strong> I know what makes the right person stop scrolling, and I’ll do the same for you.</p>
+      <div class="cta-row"><a class="btn btn-ghost" href="https://paulskurzemnieks-wq.github.io/portfolio/">See my work →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="narrow">
+    <span class="eyebrow">Questions</span>
+    <h2>Good to <em>know.</em></h2>
+    <details><summary>Do I need my own equipment?</summary><p>Use what you have. I’ll tell you exactly how to set it up so it looks premium. If you want it filmed on cinema gear, book the fly-out add-on.</p></details>
+    <details><summary>How much of my time does it take?</summary><p>One strategy call and one filming session a month. I handle the scripts and the editing.</p></details>
+    <details><summary>Can you film in person?</summary><p>Yes. Add the fly-out shoot day and I come to you. Travel is covered by you, plus a day rate.</p></details>
+    <details><summary>How does the retainer work?</summary><p>It’s an ongoing monthly partnership, billed monthly. Every month we plan, film and deliver 8 reels. Bigger founders or extra reels get a custom retainer.</p></details>
+    <details><summary>Why not just hire an agency?</summary><p>Agencies make content that looks like everyone else’s. I build it around you and the customer you want, and I direct and edit every reel myself.</p></details>
+    <details><summary>What happens after I apply?</summary><p>I read every application. If it looks like a fit, I’ll invite you to a short intro call.</p></details>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" id="apply">
+  <div class="narrow">
+    <span class="eyebrow">Work with me</span>
+    <h2>Make your content look as good as <em>your business.</em></h2>
+    <p class="lead">I work with a small number of founders at a time so every reel gets my full attention.</p>
+    <div class="cta-row"><a class="btn btn-primary" href="https://form.typeform.com/to/LDeOTyeS" target="_blank" rel="noopener">Apply to work with me →</a></div>
+  </div>
+</section>
+
+</main>
 
 <footer>
-  <span class="wordmark">Pauls <span style="color: var(--accent);">Kurzemnieks</span></span>
-  <div>SIA · Riga, Latvia</div>
-  <div style="margin-top: 14px;">
-    <a href="https://instagram.com/realpaulzy" target="_blank" rel="noopener">Instagram</a>
-    <a href="https://realpaulzy.com" target="_blank" rel="noopener">Store</a>
-    <a href="mailto:paulskurzemnieks@gmail.com">Contact</a>
+  <div class="wrap">
+    <span>© Pauls Kurzemnieks · Riga, Latvia</span>
+    <nav>
+      <a href="https://instagram.com/realpaulzy">Instagram</a>
+      <a href="https://realpaulzy.com">Store</a>
+      <a href="mailto:paulskurzemnieks@gmail.com">Email</a>
+    </nav>
   </div>
-  <div style="margin-top: 18px; opacity: .7;">© <span id="yr"></span> Pauls Kurzemnieks. All rights reserved.</div>
 </footer>
 
-<script>
-document.getElementById('yr').textContent = new Date().getFullYear();
-if ('IntersectionObserver' in window) {
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-}
-</script>
 </body>
 </html>
